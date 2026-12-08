@@ -1,6 +1,74 @@
 {
   "editions": [
     {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "category": "Klima",
+          "title": "Ökostrom erreicht in Deutschland neuen Rekordwert, Schutzraum für wohnungslose queere Menschen, Online-Alternativen zu Amazon und Co.",
+          "summary": "Gute Nachrichten für einen noch besseren Tag!",
+          "source": "Good News",
+          "url": "https://goodnews.eu/oekostrom-erreicht-in-deutschland-neuen-rekordwert-schutzraum-fuer-wohnungslose-queere-menschen-online-alternativen-zu-amazon-und-co/",
+          "lang": "de",
+          "published": "2026-12-08T14:41:00.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #8 – Pikayzoo",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-8-pikayzoo/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-08T08:00:53.000Z"
+        },
+        {
+          "category": "Gesundheit",
+          "title": "Niedriglohnsektor schrumpft weiter, weniger Schadstoffe für Kinder",
+          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/niedriglohnsektor-schrumpft-weiter/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-07T15:28:22.000Z"
+        },
+        {
+          "category": "Tiere",
+          "title": "Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa",
+          "summary": "Stretching across Africa along the southern edge of the Sahara, the Sahel region has long been synonymous with drought, famine, and advancing desert sands.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/farmers-and-wildlife-alike-flourishing-with-drought-busting-weather-trends-in-north-africa/",
+          "lang": "en",
+          "published": "2026-12-08T14:00:29.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Local Farmers Volunteer to Harvest Firefighter’s Barley After He Was Injured Battling Crop Fires",
+          "summary": "An incredible story of kindness and community comes now from Australia, where dozens of farmers have volunteered to pull in the barley belonging to a firefighter who was injured battling blazes in his hometown.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+          "lang": "en",
+          "published": "2026-12-08T12:30:08.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Neighbors Spend $20,000 to Pave Road so Mom Wheelchair Can Finally Reach School Bus Stop",
+          "summary": "When potholes and cracks made a local road impassable for a Texas woman, neighbors paid $20,000 out of their own pockets to turn a dream most parents take for granted into a reality.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/neighbors-pave-road-wheelchair-mom/",
+          "lang": "en",
+          "published": "2026-12-07T18:32:32.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "She’s Helped Rehab and Adopt Out More Than 2,000 Stray Cats. Now She’s CNN’s Hero of the Year",
+          "summary": "Shocked by the number of feral cats in her new neighborhood, one San Bernardino resident started a nonprofit that has since put 2,000 of them in homes. Jaina Spagis and Cats of San Bernardino have helped, rehabbed, and found homes for more than 2,000 cats.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/shes-helped-rehab-and-adopt-out-more-than-2000-stray-cats-now-shes-cnns-hero-of-the-year/",
+          "lang": "en",
+          "published": "2026-12-07T17:30:27.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-07",
       "items": [
         {
@@ -1593,66 +1661,7 @@
           "published": "2026-11-07T11:00:33.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-07",
-      "items": [
-        {
-          "category": "Gesellschaft",
-          "title": "Für mehr Miteinander – 7 Projekte, die obdach- und wohnungslose Menschen unterstützen",
-          "summary": "In Deutschland und der Welt setzen sich Initiativen dafür ein, dass obdach- und wohnungslose Menschen neue Perspektiven erhalten – und wie wir alle ein Stück Solidarität leben können.",
-          "source": "Good News",
-          "url": "https://goodnews.eu/fuer-mehr-miteinander-7-projekte-die-obdach-und-wohnungslose-menschen-unterstuetzen-2/",
-          "lang": "de",
-          "published": "2026-11-07T09:05:26.000Z"
-        },
-        {
-          "category": "Klima",
-          "title": "Globaler Fahrplan für Ausstieg aus fossiler Energie, mehr Wohlstand in Usbekistan",
-          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/globaler-fahrplan-fuer-ausstieg-aus-fossiler/",
-          "lang": "de",
-          "published": "2026-11-06T15:06:34.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "People Around the World Help Buy Royal Estate for Wildlife Conservation",
-          "summary": "The curlew, mountain bumblebee, lapwing, and other wading birds are just some of the animals calling a one-of-a-kind noble estate home.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/people-around-the-world-help-buy-royal-estate-for-wildlife-conservation/",
-          "lang": "en",
-          "published": "2026-11-06T21:16:55.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Man Spends 12 Days Returning Lost Cash a Laborer Needed for His Daughter",
-          "summary": "A man in southern Brazil was surprised to find a wad of cash on the ground in a public plaza with no one around looking for it.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/man-spends-12-days-returning-lost-cash-a-laborer-needed-for-his-daughter/",
-          "lang": "en",
-          "published": "2026-11-06T16:30:31.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "Venomous Primate Believed Extinct for 100 Years Was Hiding in Plain Sight All Along",
-          "summary": "This big-eyed furball is the Bangka slow loris, a creature that in 2015 was believed to potentially be extinct. As the video demonstrates, the Bangka slow loris (N.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/venomous-primate-believed-extinct-for-100-years-was-hiding-in-plain-sight-all-along/",
-          "lang": "en",
-          "published": "2026-11-06T14:00:28.000Z"
-        },
-        {
-          "category": "Klima",
-          "title": "Geothermal Utilities Power Wave of US Affordable Housing with 40% Energy Savings",
-          "summary": "A natural gas utility in Vermont struck a first-in-the-nation deal that will soon be saving customers money by turning to geothermal energy.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/geothermal-utilities-power-wave-of-us-affordable-housing-with-40-energy-savings/",
-          "lang": "en",
-          "published": "2026-11-06T12:30:16.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
