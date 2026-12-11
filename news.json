@@ -1,6 +1,101 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "items": [
+        {
+          "category": "Tiere",
+          "title": "Gesetz für mehr Organspenden, Schutzgebiet für tausende Jaguare",
+          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/gesetz-fuer-mehr-organspenden/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-11T14:52:50.000Z"
+        },
+        {
+          "category": "Tiere",
+          "title": "Wenn Fischer zu Meeresschützern werden",
+          "summary": "Weniger illegale Fischerei, mehr Schutz für bedrohte Fischarten: In der türkischen Gökova-Bucht zeigt ein ungewöhnliches Naturschutzprojekt erste Erfolge. Inzwischen wird das Modell auch in anderen Küstenregionen umgesetzt.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/fischer-in-tuerkei-zu-meeresschutzern-werden/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-11T12:56:42.000Z"
+        },
+        {
+          "category": "Gesundheit",
+          "title": "Deutschland führt Widerspruchslösung bei Organspende ein, Kinder sind weniger Schadstoffen ausgesetzt, Aufforstung hilft seltenem Singvogel",
+          "summary": "Sechs gute Nachrichten für einen guten Start ins Wochenende.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/deutschland-fuehrt-widerspruchsloesung-bei-organspende-ein-kinder-sind-weniger-schadstoffen-ausgesetzt-aufforstung-hilft-seltenem-singvogel/",
+          "lang": "de",
+          "published": "2026-12-11T09:30:44.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #11 – Laura",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-11-laura/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-11T08:00:42.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Kleine Rituale, große Wirkung: was wir von der ayurvedischen Tagesroutine lernen können",
+          "summary": "Kaum klingelt der Wecker, setzen dich die ersten Nachrichten und Terminerinnerungen auf dem Display unter Druck. Der Stress beginnt, noch bevor du aus dem Bett bist.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/kleine-rituale-grosse-wirkung-was-wir-von-der-ayurvedischen-tagesroutine-lernen-koennen/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-10T07:30:00.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Goodbye, Punch: The Orphaned Monkey Who Won the World’s Heart Leaves a Legacy of Kindness",
+          "summary": "Punch, the orphaned baby macaque who won hearts around the world by clinging to a stuffed orangutan, has died. Fans who donated hundreds of thousands of dollars during his short life are now giving in his memory.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/goodbye-punch-the-orphaned-monkey-who-won-the-worlds-heart-leaves-a-legacy-of-kindness/",
+          "lang": "en",
+          "published": "2026-12-11T16:51:40.000Z"
+        },
+        {
+          "category": "Tiere",
+          "title": "Rescuers Spend 3 Hours Pulling Bison Herd Out of Sinking Mud: ‘Animal Wellbeing is always priority’",
+          "summary": "Incredible footage of first responders rescuing a herd of European bison up to their horns in mud has gone viral overnight on Monday.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/rescuers-spend-3-hours-pulling-bison-herd-out-of-sinking-mud-animal-wellbeing-is-always-priority/",
+          "lang": "en",
+          "published": "2026-12-11T16:30:49.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Two Lifesaving Kidney Transplants Sparked by a Single Facebook Post",
+          "summary": "A single Facebook post from a Florida teacher set off a chain reaction, resulting in two life-saving kidney transplants. Kathy DeBellis, a Seminole High School AP History teacher, has polycystic kidney disease and knew a transplant would eventually be …",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+          "lang": "en",
+          "published": "2026-12-11T14:36:22.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Streaming Platforms Move to Protect Their Artists with Crack Down on AI Generated Music",
+          "summary": "Millions of fully AI-generated songs are being pulled from streaming platforms in a bid to protect the artists whose work is being crowded out.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/streaming-platforms-move-to-protect-their-artists-with-crack-down-on-ai-generated-music/",
+          "lang": "en",
+          "published": "2026-12-11T14:30:02.000Z"
+        },
+        {
+          "category": "Klima",
+          "title": "How Himalayan Homes Stay Toasty Without Heaters",
+          "summary": "In Ladakh, where winter temperatures can plunge well below freezing, keeping a home warm costs time and money. It can mean hours spent gathering firewood and tending indoor fires — and living with the smoke they produce.",
+          "source": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/passive-solar-heating-ladakh/",
+          "lang": "en",
+          "published": "2026-12-11T08:00:28.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "items": [
         {
@@ -1575,84 +1670,7 @@
           "published": "2026-11-10T12:30:35.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-10",
-      "items": [
-        {
-          "category": "Gesundheit",
-          "title": "Aufblasbare Segel für Frachtschiffe, Dorf aus Millionen Plastikflaschen",
-          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/aufblasbare-segel-fuer-frachtschiffe/",
-          "lang": "de",
-          "published": "2026-11-09T15:27:33.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "Actor, 85, takes to the stage despite Alzheimer’s diagnosis",
-          "summary": "Peter Marinker is continuing his stage career after being diagnosed with Alzheimer’s, taking on a role in Samuel Beckett’s Krapp’s Last Tape",
-          "source": "Positive News",
-          "url": "https://www.positive.news/society/actor-85-takes-to-the-stage-despite-alzheimers-diagnosis/",
-          "lang": "en",
-          "published": "2026-11-10T11:34:34.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "Man’s Halloween Skeletons Prove Perfect Treat to Woman Battling Breast Cancer",
-          "summary": "A man who received nothing but hate mail for his Halloween hobby proved to be just the treat that Tammy Wyche needed to brighten her weekly drive to cancer treatment appointments.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/mans-halloween-skeletons-prove-perfect-treat-to-woman-battling-breast-cancer/",
-          "lang": "en",
-          "published": "2026-11-09T19:30:36.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "This Diwali, Trade the Doom Scroll for These 10 Questions",
-          "summary": "GNN Voices is a new series of first-person pieces from people worth listening to: practitioners, researchers, teachers, and neighbors sharing what they’ve learned and how they see things. My dad’s name was Kiran.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/this-diwali-trade-the-doom-scroll-for-these-10-questions/",
-          "lang": "en",
-          "published": "2026-11-09T18:59:42.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Colleges Are Getting Creative to Help Students With Kids",
-          "summary": "This story was originally published by Open Campus. Walking by New River’s advising office one day, Stephanie Addikis noticed that the coloring books and Legos that she had helped stock in a nearby box were … “well-loved.” This was just what she was hoping …",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/rural-colleges-student-parents-support/",
-          "lang": "en",
-          "published": "2026-11-09T16:39:10.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Interpreting Autistic Cues Is Difficult, a Teen Built an App That’s Helping Hundreds of Families",
-          "summary": "Watching adults misunderstand the cues of his autistic cousin, a teen taught himself machine learning to build technology that could help them.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/15-yo-teaches-himself-machine-learning-to-build-app-that-interprets-autistic-communication/",
-          "lang": "en",
-          "published": "2026-11-09T16:30:23.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Fish Stocks Thrive Thanks to This Pink Seaweed and Locals Who Protected It",
-          "summary": "Seabed Thriving 10 Years After Scottish Dredging Ban Islanders Celebrate Protections of Their Magical Maerl Beds Fish Stocks Thrive Thanks to This Strange Seaweed and Locals Who Protected It A ban on industrial scallop dredging has been “the most amazing …",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/fish-stocks-thrive-thanks-to-this-strange-seaweed-and-locals-who-protected-it/",
-          "lang": "en",
-          "published": "2026-11-09T15:49:42.000Z"
-        },
-        {
-          "category": "Natur",
-          "title": "‘Digital advances are reshaping nature conservation’ say experts",
-          "summary": "Technology and the rapid advance of AI are opening up new possibilities in the race to save nature, according to a report",
-          "source": "Positive News",
-          "url": "https://www.positive.news/environment/digital-advances-are-reshaping-nature-conservation-say-experts/",
-          "lang": "en",
-          "published": "2026-11-09T13:44:06.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
