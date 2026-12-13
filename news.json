@@ -1,6 +1,29 @@
 {
   "editions": [
     {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Tierheim-Hunde feiern Weihnachten in Familien, Kostenlose Weihnachts-Tauschbörs, Nachbarn organisieren Weihnachts-Aktionen",
+          "summary": "Vorfreude pur zum dritten Advent: Entdeckt heute die schönsten und herzlichsten Vorweihnachts-Aktionen aus ganz Deutschland.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/tierheim-hunde-feiern-weihnachten-in-familien-kostenlose-weihnachts-tauschboers-nachbarn-organisieren-weihnachts-aktionen/",
+          "lang": "de",
+          "published": "2026-12-13T09:09:27.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #13 – Ruth",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-13-ruth/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-13T08:00:29.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "items": [
         {
@@ -1575,66 +1598,7 @@
           "published": "2026-11-12T14:00:23.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-12",
-      "items": [
-        {
-          "category": "Klima",
-          "title": "Kopenhagen verbietet Werbung für klimaschädlichen Transport, Gericht stärkt Rechte queerer Menschen in Trinidad und Tobago",
-          "summary": "Gute Nachrichten für eine gute Wochenmitte.",
-          "source": "Good News",
-          "url": "https://goodnews.eu/kopenhagen-verbietet-werbung-fuer-klimaschaedlichen-transport-gericht-staerkt-rechte-queerer-menschen-in-trinidad-und-tobago/",
-          "lang": "de",
-          "published": "2026-11-11T12:02:03.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Brave Teens Execute Paddleboard Rescue of Flooded Neighbors – ‘Faith in Humanity Restored’",
-          "summary": "A woman has had her faith in humanity restored after neighbors arrived on paddleboards to rescue her and her son during recent flooding in Florida.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/brave-teens-execute-paddleboard-rescue-of-flooded-neighbors-faith-in-humanity-restored/",
-          "lang": "en",
-          "published": "2026-11-12T12:30:42.000Z"
-        },
-        {
-          "category": "Klima",
-          "title": "Imagining the Mossy Cities of the Future",
-          "summary": "This story has been co-published by Reasons to be Cheerful and the Outrider Foundation. In 2012, Philip Wallisfurth wanted to save a tree. Citizens in Aachen, Germany, were protesting plans for a shopping center that threatened a 150-year-old tree.",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/moss-as-living-infrastructure/",
-          "lang": "en",
-          "published": "2026-11-12T08:00:43.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "Oh Whale! Revisits the Exploding Whale That Became One of the Internet’s First Viral Videos",
-          "summary": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy. Good News Network has partnered with JoyDrops to spotlight these films and talk with the filmmakers behind them.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/oh-whale-revisits-the-exploding-whale-that-became-one-of-the-internets-first-viral-videos/",
-          "lang": "en",
-          "published": "2026-11-11T19:32:59.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "For Centuries, Visitors Walked Right by 280 Unseen Ice Age Cave Paintings",
-          "summary": "The third-largest collection of Ice Age-era engravings ever found on Spain’s Mediterranean side was sitting in plain sight where visitors for centuries had been walking right by them.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/for-centuries-visitors-walked-right-by-280-unseen-ice-age-cave-paintings/",
-          "lang": "en",
-          "published": "2026-11-11T19:30:10.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "Brown Bear Population in Spain Doubles With Incredible Increase of its Breeding Range",
-          "summary": "From the brink of extinction to roaming across 6,500 square miles, populations of Cantabrian brown bears have doubled in Spain over the last 20 years to 370.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/spain-sees-incredible-doubling-of-her-brown-bear-population-and-its-breeding-range/",
-          "lang": "en",
-          "published": "2026-11-11T16:30:25.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-12"
+  "updated": "2026-12-13"
 }
