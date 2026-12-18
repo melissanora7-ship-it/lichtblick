@@ -1,6 +1,92 @@
 {
   "editions": [
     {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Street-Art in Wuppertal: Die Stadt wird zur Open-Air-Galerie",
+          "summary": "Internationale Street-Art, lokale Geschichten und eine Hommage an Pina Bausch: In Wuppertal verwandeln großformatige Wandbilder die Stadt in einen öffentlichen Kunstraum.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/street-art-in-wuppertal-open-air-galerie/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-18T10:24:06.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Ein Haus für das ganze Leben",
+          "summary": "Wie im Zukunftsdorf Waldhof durch ein neues Haus eine bestehende Gemeinschaft und eine große Zukunftsidee zusammenfinden könnten. Als ich vor etwa drei Jahren zum ersten Mal am Zukunftsdorf Waldhof war, hat mich der Ort beeindruckt.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/1-haus-fuer-das-ganze-leben/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-18T09:40:00.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #18 – Viktoria",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-18-viktoria/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-18T08:00:55.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Eine App gegen Migräne, europäische Mikrochips für digitale Unabhängigkeit, Australien schützt Lebensraum für 12.000 Koalas",
+          "summary": "Gute Nachrichten für einen guten Tag – und gute Nachrichten in eigener Sache.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/eine-app-gegen-migraene-europaeische-mikrochips-fuer-digitale-unabhaengigkeit-australien-schuetzt-lebensraum-fuer-12-000-koalas/",
+          "lang": "de",
+          "published": "2026-12-17T13:11:47.000Z"
+        },
+        {
+          "category": "Natur",
+          "title": "The Traveling Museum of Palestinian Nature",
+          "summary": "This article was produced by bioGraphic, an independent, nonprofit magazine that publishes journalism about biodiversity and conservation.",
+          "source": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/traveling-museum-of-palestinian-nature/",
+          "lang": "en",
+          "published": "2026-12-18T08:00:27.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Key ‘Missing Link’ Now Connects Belgium-Sized Area of Jaguar Habitat, Containing Over 1,000 Cats",
+          "summary": "Though small by itself, the creation of an 110,000-acre wildlife reserve in Brazil has suddenly united an 8.6 million-acre wildlife corridor through the world’s largest wetland.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/key-missing-link-now-connects-belgium-sized-area-of-jaguar-habitat-containing-over-1000-cats/",
+          "lang": "en",
+          "published": "2026-12-17T19:30:42.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Meet the 105-Year-Old Prom Queen. See How Her Community Came Together to Celebrate her Big Day",
+          "summary": "When staff at a Pennsylvania nursing home realized no one had celebrated Lucy Taylor’s 103rd birthday, they decided to make it up to her.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/105-year-old-winter-wonderland-prom-germantown/",
+          "lang": "en",
+          "published": "2026-12-17T15:22:24.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Congress Clears Way for Pet Shelters to Receive Donations That Would Otherwise Be Thrown Out",
+          "summary": "Animal shelters are celebrating the passage of a bill that clears legal hurdles to donating pet food and other supplies. The federal law will guarantee liability protections for those looking to make good faith donations of expired or second hand products, …",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/congress-clears-way-for-pet-shelters-to-receive-donations-that-would-otherwise-be-thrown-out/",
+          "lang": "en",
+          "published": "2026-12-17T14:00:31.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
+          "summary": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+          "lang": "en",
+          "published": "2026-12-17T12:30:08.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-17",
       "items": [
         {
@@ -1611,66 +1697,7 @@
           "published": "2026-11-16T14:00:03.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-16",
-      "items": [
-        {
-          "category": "Gesellschaft",
-          "title": "805 Millionen Euro Strafe gegen Meta, Gesetz gegen Abholzung, Frankreich will bedrohte Aale besser schützen",
-          "summary": "Gute Nachrichten für einen guten Start in die neue Woche.",
-          "source": "Good News",
-          "url": "https://goodnews.eu/805-millionen-euro-strafe-gegen-meta-gesetz-gegen-abholzung-frankreich-will-bedrohte-aale-besser-schuetzen/",
-          "lang": "de",
-          "published": "2026-11-16T12:33:54.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "Climbers Lug Endangered and Orphaned Seal Pup Up a Cliff to Safety",
-          "summary": "What began as an exciting hiking trip quickly turned into something else entirely when climbers in Greece found an orphaned seal pup on a beach at the bottom of a cliff.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/climbers-lug-endangered-and-orphaned-seal-pup-up-a-cliff-to-safety/",
-          "lang": "en",
-          "published": "2026-11-16T12:30:00.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "Can Barbershops Turn Trust Into Better Health for Black Men?",
-          "summary": "It is a Tuesday morning at Against Da Grain, a barbershop on a quiet street on Staten Island’s North Shore. Owner Sean White is rounding off a cut for a middle-aged Black man while another customer waits nearby.",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/barbershops-black-men-hypertension-screenings/",
-          "lang": "en",
-          "published": "2026-11-16T08:00:15.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "They Became Pen Pals as Teens, Now 32 Years Later They’re Happily Married",
-          "summary": "In 1994, David vacationed on the Greek island of Kos with his family for a memorable week in which the English teen met a new pen pal. There were 12 kids, all from different families, that became a friendly pack. One of them was Jodie, who was 15 at the time.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/they-became-pen-pals-as-teens-now-32-years-later-theyre-happily-married/",
-          "lang": "en",
-          "published": "2026-11-15T22:29:05.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "World-First Bone Marrow Transplant Successfully Treats Non-Malignant Disease",
-          "summary": "A Catholic health care system in the American Midwest has successfully completed the world’s first reported bone marrow transplant to treat a non-malignant disease.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/world-first-bone-marrow-transplant-successfully-treats-non-malignant-disease/",
-          "lang": "en",
-          "published": "2026-11-15T20:32:08.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "San Francisco Gets its Largest-Ever Gift: $100M for Public Parks From Airbnb Founder",
-          "summary": "Airbnb CEO Brian Chesky announced a groundbreaking $100 million donation to San Francisco’s parks, the largest-ever single-donor gift to the city in its history. Mayor Daniel Lurie joined Chesky for the announcement last week in Golden Gate Park.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/san-francisco-gets-100m-gift-for-public-parks-from-airbnb-ceo/",
-          "lang": "en",
-          "published": "2026-11-15T15:36:21.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-17"
+  "updated": "2026-12-18"
 }
