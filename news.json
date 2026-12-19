@@ -1,6 +1,74 @@
 {
   "editions": [
     {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #19 – Dennis",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-19-dennis/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-19T08:00:58.000Z"
+        },
+        {
+          "category": "Klima",
+          "title": "Globale Waldbrand-Emissionen auf Tiefstand, Bahn holt alte Trassen zurück",
+          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/globale-waldbrand-emissionen-auf-tiefstand/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-18T15:10:46.000Z"
+        },
+        {
+          "category": "Klima",
+          "title": "Rekordstrafe für TikTok, HPV-Impfung zeigt Wirkung, Deutschland verbraucht weniger Energie",
+          "summary": "Sechs gute Nachrichten für einen guten Start ins Wochenende.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/rekordstrafe-fuer-tiktok-hpv-impfung-zeigt-wirkung-deutschland-verbraucht-weniger-energie/",
+          "lang": "de",
+          "published": "2026-12-18T12:10:49.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+          "summary": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual adoption across Europe.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+          "lang": "en",
+          "published": "2026-12-18T16:30:28.000Z"
+        },
+        {
+          "category": "Tiere",
+          "title": "Critically-Endangered Crocodile Reintroduction Celebrated as ‘Miracle on the Orinoco’",
+          "summary": "One of the world’s most endangered reptiles has been given a massive chance to reestablish itself in the wild, as Colombian authorities have released 19 adult Orinoco crocodiles back into the mighty river.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/critically-endangered-crocodile-reintroduction-celebrated-as-miracle-on-the-orinoco/",
+          "lang": "en",
+          "published": "2026-12-18T14:00:32.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
+          "summary": "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the off-season.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+          "lang": "en",
+          "published": "2026-12-18T12:30:50.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "She Received 500,000 Christmas Cards as a Dying Wish – Then Lived to Tell the Story 66 Years Later",
+          "summary": "In 1960, 9-year-old Dorothy Ridgeway was thought to be dying, and she said she wanted Christmas cards. More than half a million arrived from around the world.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+          "lang": "en",
+          "published": "2026-12-18T11:30:12.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-18",
       "items": [
         {
@@ -1602,102 +1670,7 @@
           "published": "2026-11-17T15:55:24.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-17",
-      "items": [
-        {
-          "category": "Gesellschaft",
-          "title": "Das Good News Magazin braucht 1.000 neue Abos",
-          "summary": "Was 2016 mit einer spontanen guten Nachricht unter Freunden begann, ist heute Deutschlands größtes Magazin für Positiven Journalismus. Eine Geschichte über Mut, Zufälle, Gemeinschaft – und die Überzeugung, dass gute Nachrichten die Welt verändern können.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/zehn-jahre-good-news-magazin/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-17T11:51:52.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "Weiblichkeitsgefühl statt Brustamputation",
-          "summary": "Der Alltag eines Menschen ist von Grund auf stark durchstrukturiert und hält eine Menge Herausforderungen bereit. Stellt man sich nun vor, zusätzlich mit der Diagnose Brustkrebs konfrontiert zu sein, kommt eine weitere, schwerwiegende Belastung hinzu.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/weiblichkeitsgefuehl-statt-brustamputation/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-17T11:48:15.000Z"
-        },
-        {
-          "category": "Klima",
-          "title": "Wärmepumpen könnten EU-Emissionen um ein Viertel senken, Hoffnung für Menschen mit Diabetes, fünf Millionen Euro für sichereren Verkehr",
-          "summary": "Gute Nachrichten für einen guten Tag.",
-          "source": "Good News",
-          "url": "https://goodnews.eu/waermepumpen-koennten-eu-emissionen-um-ein-viertel-senken-hoffnung-fuer-menschen-mit-diabetes-fuenf-millionen-euro-fuer-sichereren-verkehr/",
-          "lang": "de",
-          "published": "2026-11-17T10:35:48.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "Mobile Notaufnahme, besserer Nachweis von K.O.-Tropfen",
-          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/mobile-notaufnahme/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-16T15:16:26.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Nachhaltiger Luxus: Wie Premium-Reisen grüner werden",
-          "summary": "Die Terrasse liegt im Morgenlicht, der Kaffee ist frisch, das Meer ruhig. So sieht für viele eine gelungene Premium-Reise aus. Wie stark sie Klima, Natur und Ressourcen belastet, sieht man diesem Bild nicht an.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/nachhaltiger-luxus-wie-premium-reisen-gruener-werden/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-16T12:42:00.000Z"
-        },
-        {
-          "category": "Natur",
-          "title": "A Waterfall of Fog and Lots of Lighting, These Images Won the UK’s Weather Photography Awards",
-          "summary": "From a waterfall of fog to almighty storms and sunrises, the winners of the 2026 Weather Photographer of the Year competition have been announced.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/a-waterfall-of-fog-and-almighty-storms-these-images-won-the-uks-weather-photography-awards/",
-          "lang": "en",
-          "published": "2026-11-17T12:30:18.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "The People Who Became Wildlife",
-          "summary": "What might it be like to be a bird? Initially Helen Lawy thought being a kestrel would mean freedom. “I love birds, and particularly kestrels — when they’re hovering, they have an amazing overview of the landscape,” she says.",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/people-became-wildlife-river-tone/",
-          "lang": "en",
-          "published": "2026-11-17T08:00:02.000Z"
-        },
-        {
-          "category": "Klima",
-          "title": "Farmer Finds Unknown Seeds in His Attic – and Grows an Ancient ‘Miracle’ Grain",
-          "summary": "From the sun-soaked plains of Parma comes the story of an Italian farmer who accidentally brought on a Biblical resurrection with very modern implications for our food system.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/farmer-finds-unknown-seeds-in-his-attic-and-grows-an-ancient-miracle-grain/",
-          "lang": "en",
-          "published": "2026-11-16T19:30:28.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "30% Drop in Levels of Forever Chemicals in England’s Rivers, 49% in Fish – ‘Brilliant to See’",
-          "summary": "2 prominent chemical compounds prohibited under international law over health concerns are being found at substantially lower concentrations in England’s rivers.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/30-drop-in-levels-of-forever-chemicals-in-englands-rivers-49-in-fish-brilliant-to-see/",
-          "lang": "en",
-          "published": "2026-11-16T16:30:13.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Tokyo Tackles Trash Troubles with New Generation of Robotic Street Waste Bins",
-          "summary": "A new generation of trash bins are aimed at conserving Japanese civic culture while addressing one of the country’s largest tourism headaches.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/tokyo-tackles-trash-troubles-with-new-generation-of-robotic-street-waste-bins/",
-          "lang": "en",
-          "published": "2026-11-16T14:00:03.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-18"
+  "updated": "2026-12-19"
 }
