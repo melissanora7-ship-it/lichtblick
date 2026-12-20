@@ -1,6 +1,38 @@
 {
   "editions": [
     {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Advent, Advent, das vierte Lichtlein brennt!",
+          "summary": "Heute ist der vierte Advent – Zeit für die letzte Ausgabe unserer Good Christmas Kampagne. Was euch erwartet? Weihnachtliche Good News und jede Menge Geschenke-Inspiration.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/advent-advent-das-vierte-lichtlein-brennt/",
+          "lang": "de",
+          "published": "2026-12-20T09:00:24.000Z"
+        },
+        {
+          "category": "Gesundheit",
+          "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
+          "summary": "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+          "lang": "en",
+          "published": "2026-12-19T21:24:54.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
+          "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-12-19-2026/",
+          "lang": "en",
+          "published": "2026-12-19T20:54:38.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-19",
       "items": [
         {
@@ -1602,75 +1634,7 @@
           "published": "2026-11-18T14:00:45.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-18",
-      "items": [
-        {
-          "category": "Gesellschaft",
-          "title": "Weltweiter Ökostrom-Boom, was Menschen zum Klimaschutz motiviert, Frauenkollektiv treibt Reycyling in Peru voran",
-          "summary": "Gute Nachrichten, heute auch in eigener Sache.",
-          "source": "Good News",
-          "url": "https://goodnews.eu/weltweiter-oekostrom-boom-was-menschen-zum-klimaschutz-motiviert-frauenkollektiv-treibt-reycyling-in-peru-voran/",
-          "lang": "de",
-          "published": "2026-11-18T11:40:49.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Studieren ab 50 an der OVGU in Magdeburg",
-          "summary": "Lernen hört nicht auf: „Studieren ab 50“ an der OVGU in Magdeburg eröffnet älteren Menschen einen Zugang zu wissenschaftlicher Weiterbildung und zum Austausch mit jüngeren Studierenden.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/studieren-ab-50-an-der-ovgu-in-magdeburg/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-18T09:27:00.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "Scientists ‘Cure’ Deadly Brain Tumors in Every Mouse Tested with New Cancer Therapy",
-          "summary": "In experiments involving mice, scientists successfully eliminated an aggressive childhood brain cancer while also providing lasting protection.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/scientists-cure-deadly-brain-tumors-in-every-mouse-tested-with-new-cancer-therapy/",
-          "lang": "en",
-          "published": "2026-11-18T12:30:20.000Z"
-        },
-        {
-          "category": "Natur",
-          "title": "What We’re Reading: Phone Bans Are Improving Kids’ Test Scores",
-          "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here.",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/what-were-reading-phone-bans-improving-test-scores/",
-          "lang": "en",
-          "published": "2026-11-18T08:00:04.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "West Coast’s First Ever Sea Turtle Hatchlings Released into the Pacific (LOOK)",
-          "summary": "Olive ridley sea turtle hatchlings saved from an approaching storm in California were released into the wild over the weekend.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-          "lang": "en",
-          "published": "2026-11-17T19:30:43.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Algeria Returns Kindness Shown by Kansans Who Welcomed its World Cup Team with the Trip of a Lifetime",
-          "summary": "In early November, several exhausted Kansas families touched down in Algeria at 4:30 a.m. and were shocked at what was waiting for them.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
-          "lang": "en",
-          "published": "2026-11-17T16:30:41.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Warren Buffett Gives Away $5.5 Billion in Thanksgiving Gift, Saying Kindness Is Priceless",
-          "summary": "Warren Buffett marked another Thanksgiving by converting thousands of Berkshire Hathaway shares into a charitable donation valued at about $5.5 billion.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
-          "lang": "en",
-          "published": "2026-11-17T15:55:24.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-19"
+  "updated": "2026-12-20"
 }
