@@ -1,6 +1,83 @@
 {
   "editions": [
     {
+      "date": "2026-12-21",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Pan de Muertos",
+          "summary": "Ein süßes Brot voller Erinnerung: Pan de Muerto gehört in Mexiko zum Día de Muertos, dem Fest zum Gedenken an verstorbene Angehörige.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/pan-de-muertos/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-21T11:25:10.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Wie KI gestohlene Kunstwerke wieder aufspürt",
+          "summary": "Jahrzehntelang verschwundene Gemälde und historische Keramikfliesen kehren zurück. Bei der Suche nach gestohlener Kunst setzen Ermittler:innen zunehmend auf künstliche Intelligenz.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/ki-gestohlene-kunstwerke-wieder-aufspuert/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-21T10:56:00.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #21 – Pia",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-21-pia/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-21T08:00:05.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #20 – Yannic",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-20-yannic/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-20T08:00:49.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "How Bogotá Took Back Its Streets With Paint and Plants",
+          "summary": "The junction between Calle 75 and Carrera 22 used to be a pedestrian’s nightmare, recalls Johanna Morales. In Bogotá’s bohemian San Felipe neighborhood, reckless driving and insufficient speed restrictions had made crossing the road a quasi-religious …",
+          "source": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/bogota-barrios-vitales/",
+          "lang": "en",
+          "published": "2026-12-21T08:00:20.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Human Jawbone Found on the Beach Believed to Belong to Viking",
+          "summary": "A dog walker found a human jawbone washed up on a beach—and it’s thought to have belonged to a Viking. David Shand was strolling along the east side of the coastal stream known as the Dunnet Burn when he saw a mandible with five teeth sitting on the sand.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+          "lang": "en",
+          "published": "2026-12-20T22:08:26.000Z"
+        },
+        {
+          "category": "Natur",
+          "title": "Seasons Greetings, Earthlings! NASA Unveils Reindeer, Angel, and Christmas Tree Made of Stars",
+          "summary": "A festive new collection of images unveiled from NASA’s Chandra and other telescopes is providing cheerful greetings of the season.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+          "lang": "en",
+          "published": "2026-12-20T19:26:50.000Z"
+        },
+        {
+          "category": "Gesundheit",
+          "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+          "summary": "Walnuts have been linked to lowering cholesterol, boosting heart health, and may could even prevent Alzheimer’s disease. Now, a new study shows that eating the tree nut can lower the risk of diabetes.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+          "lang": "en",
+          "published": "2026-12-20T17:21:55.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-20",
       "items": [
         {
@@ -1566,75 +1643,7 @@
           "published": "2026-11-17T14:00:28.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-19",
-      "items": [
-        {
-          "category": "Gesellschaft",
-          "title": "Unicef-Konzert: United for Children in Hamburg",
-          "summary": "Du liebst Konzerte und willst mit deinem Besuch auch noch etwas Gutes tun? Dann komm zum Konzert United for Children am 25.11.2026. Wir haben mit dem Initiator Stefan Lohmann aus Hamburg für das Good News Magazin gesprochen: Warum dieses Konzert?",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/unicef-konzert-united-for-children-in-hamburg/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-19T09:31:59.000Z"
-        },
-        {
-          "category": "Klima",
-          "title": "Größter Süßwassersee der Erde erholt sich, Kuscheln rettet Frühchen",
-          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/groesster-suesswassersee-der-erde-erholt-sich/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-18T15:20:46.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Over 100 Cave Bear Skeletons Found in ‘Sensational’ Discovery by Alpine Guide",
-          "summary": "The “sensational” discovery of a cave containing the skeletons of over 100 extinct cave bears has been revealed by local authorities.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
-          "lang": "en",
-          "published": "2026-11-19T12:30:10.000Z"
-        },
-        {
-          "category": "Klima",
-          "title": "The Waterless, Hyper-Efficient Machines That Clean Clothes With Carbon Dioxide",
-          "summary": "This story was originally published by Grist. Sign up for Grist’s weekly newsletter here. Doing the laundry has grown easier and more efficient over the years, yet two things have always remained the same: A washing machine needs water, and a dryer needs …",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/carbon-dioxide-laundry-machine/",
-          "lang": "en",
-          "published": "2026-11-19T08:00:13.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "Students Fighting to Save Poached Plant Species That Only Exists in Near Their Campus",
-          "summary": "Scientists at Santa Clara University are sparing no effort to save a one-of-a-kind wildflower as unique as their county. Commonly known as the Santa Clara Valley “liveforever,” this flowering succulent is a vital food source for pollinators, but also one of …",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/students-fighting-to-save-poached-plant-species-that-only-exists-near-their-campus/",
-          "lang": "en",
-          "published": "2026-11-18T19:30:50.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Siblings Build 430-Step ‘Sky Ladder’ for Their Mother Who Refuses to Live in the City",
-          "summary": "The children of an elderly Chinese mother have touched the hearts of millions by painstakingly building a new staircase by hand up the side of a mountain to help her reach her home more easily.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/siblings-build-430-step-sky-ladder-for-their-mother-who-refuses-to-live-in-the-city/",
-          "lang": "en",
-          "published": "2026-11-18T16:30:42.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "This Blue Whale Population Grew 1,000% Since the End of Antarctic Whaling",
-          "summary": "Antarctic blue whales have increased in number 1,000% since 1973 when the harpoons were finally hung up for good. Growing from just 418 whales to 4,018, the superb recovery has averaged 4.5% per year.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/this-blue-whale-population-grew-1000-since-the-end-of-whaling/",
-          "lang": "en",
-          "published": "2026-11-18T14:00:45.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-20"
+  "updated": "2026-12-21"
 }
