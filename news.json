@@ -1,6 +1,101 @@
 {
   "editions": [
     {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Leche Asada",
+          "summary": "Ein beliebtes südamerikanisches Dessert, das besonders in Chile und Peru bekannt ist. Es ähnelt einem Flan und bekommt durch das Backen eine leicht gebräunte Oberfläche und eine feine Karamellnote. Sie lässt sich auch im Solarofen zubereiten.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/leche-asada/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-23T10:00:43.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Das Deutsche „Sonnenmärchen“",
+          "summary": "In Deutschland hat eine idealistisch motivierte Bewegung wesentlich dazu beigetragen, den größten Kernfusionsreaktor unserer Welt nutzbar zu machen: die Sonne.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/sonnenmarchen-solar/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-23T10:00:43.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #23 – Lucia",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-23-lucia/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-23T08:00:08.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "55 gute Nachrichten aus 2026",
+          "summary": "Ein Gemeinschaftsartikel von Hannah Paprotny und Pia Drees. Mit aktuellen Updates von Viktoria Franke. 55 gute Nachrichten aus 2026 – und bei manchen ist die Geschichte seit unserem ersten Artikel schon weitergegangen.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/55-gute-nachrichten-aus-2026/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-23T07:32:00.000Z"
+        },
+        {
+          "category": "Wissenschaft",
+          "title": "Mehrheit steht hinter dem öffentlich-rechtlichen Rundfunk, Hoffnung im Kampf gegen Blasenkrebs, Forschende bringen Holz ohne Strom zum Leuchten",
+          "summary": "Gute Nachrichten für einen wieder länger werdenden Tag.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/mehrheit-steht-hinter-dem-oeffentlich-rechtlichen-rundfunk-hoffnung-im-kampf-gegen-blasenkrebs-forschende-bringen-holz-ohne-strom-zum-leuchten/",
+          "lang": "de",
+          "published": "2026-12-22T12:07:47.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Reasons to be Cheerful’s 2026 Annual Report",
+          "summary": "Readers! It’s our year-end membership drive. We need to raise $90,000 by December 31 to close our budget gap — and we’re over two-thirds of the way there. Will you help get across the finish line?",
+          "source": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/2026-annual-report/",
+          "lang": "en",
+          "published": "2026-12-23T08:00:25.000Z"
+        },
+        {
+          "category": "Natur",
+          "title": "Ancient Forests Swallowed by the Ocean Have Become ‘Peat Reefs’ Teeming with Marine Life",
+          "summary": "Ancient forests that grew on the coast of Mozambique thousands of years ago have been found again beneath the sea, where they now teem with marine life at similar levels of biodiversity to coral reefs.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/ancient-forests-swallowed-by-the-ocean-have-become-peat-reefs-teeming-with-marine-life/",
+          "lang": "en",
+          "published": "2026-12-22T19:30:06.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Gold Coins Clinking into Salvation Army Kettles: $1,000 Coin in Springfield, $2,000 in PA",
+          "summary": "With the price of gold up 50% since 2024, this year’s tradition of anonymously dropping gold coins into Salvation Army kettles is particularly inspiring.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/gold-coins-clinking-into-salvation-army-kettles-1000-coin-in-springfield-2000-in-pa/",
+          "lang": "en",
+          "published": "2026-12-22T16:30:48.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
+          "summary": "A 6-year-old boy who spent a freezing night alone in the rugged Arizona mountains was found alive and smiling by rescuers, after more than 50 people joined an extensive search Genghis Ahmed had become separated from his family during a hike near Tucson …",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
+          "lang": "en",
+          "published": "2026-12-22T14:00:55.000Z"
+        },
+        {
+          "category": "Gesundheit",
+          "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
+          "summary": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port told her class that her husband, Jeremie, had been diagnosed with a …",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
+          "lang": "en",
+          "published": "2026-12-22T13:30:33.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "items": [
         {
@@ -1602,66 +1697,7 @@
           "published": "2026-11-20T22:00:41.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-21",
-      "items": [
-        {
-          "category": "Tiere",
-          "title": "7 Rekorde, die der Welt guttun",
-          "summary": "Wenn Rekorde die Energiewende pushen, Arten schützen und Menschen verbinden, feiern wir gerne mit!",
-          "source": "Good News",
-          "url": "https://goodnews.eu/7-rekorde-die-der-welt-guttun/",
-          "lang": "de",
-          "published": "2026-11-21T09:09:02.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "Häuser ohne Heizung und Klimaanlage, Fitness-Training im Museum",
-          "summary": "Der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/haeuser-ohne-heizung-und-klimaanlage/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-20T15:24:23.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Your Positive Weekly Horoscope: ‘Free Will Astrology’ by Rob Brezsny",
-          "summary": "Our partner Rob Brezsny, whose latest book is Enlightenment for Rebels: Celebrating Our Wild and Sacred Earthly Selves, provides his weekly wisdom to enlighten our thinking and motivate our mood.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/horoscope-from-rob-brezsnys-free-will-astrology-11-21-2026/",
-          "lang": "en",
-          "published": "2026-11-21T11:00:55.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-          "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/__trashed-70/",
-          "lang": "en",
-          "published": "2026-11-20T22:00:41.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Community Steps Up to Replace Teen Business Owner’s Stolen Landscaping Equipment",
-          "summary": "When a Kansas business owner suffered the theft of some $20,000 in landscaping machinery, his community raised money to replace all of it. Sonny Gallardo started a landscape company when he was just in 6th grade.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/community-steps-up-to-replace-teen-business-owners-stolen-landscaping-equipment/",
-          "lang": "en",
-          "published": "2026-11-20T16:00:53.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "Rhino Dung Paper Is How This Family Makes Money and Protects These Amazing Animals",
-          "summary": "A father-daughter entrepreneurial duo in India have pioneered a method of paper making with rhino dung harvested by locals.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/father-daughter-business-sells-paper-and-stationery-made-from-rhino-dung/",
-          "lang": "en",
-          "published": "2026-11-20T14:00:46.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-22"
+  "updated": "2026-12-23"
 }
