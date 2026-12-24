@@ -1,6 +1,83 @@
 {
   "editions": [
     {
+      "date": "2026-12-24",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Good News Adventskalender Türchen #24 – David",
+          "summary": "24 Türchen, 24 persönliche Einblicke: In unserem Good News Adventskalender verraten die Menschen hinter dem Magazin, was sie 2026 begeistert, bewegt oder überrascht hat – also ihre ganz persönlichen Good News, Good Feelings oder Good Finds.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/good-news-adventskalender-tuerchen-24-david/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-24T08:00:12.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Mehr Menschen schenken Secondhand, kostenloses Weihnachtsessen für Menschen in Not, Webseite bringt Menschen in der Weihnachtszeit zusammen",
+          "summary": "Sechs gute Nachrichten, die deinen Tag besser machen.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/mehr-menschen-schenken-secondhand-kostenloses-weihnachtsessen-fuer-menschen-in-not-webseite-bringt-menschen-in-der-weihnachtszeit-zusammen/",
+          "lang": "de",
+          "published": "2026-12-23T11:59:22.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Spritzgebäck",
+          "summary": "Spritzgebäck gehört zu den Klassikern der Weihnachtsbäckerei. Das macht nicht nur Spaß, sondern bringt auch ein Stück nostalgische Backtradition in die Küche.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/spritzgebaeck/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-23T11:51:56.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Wie aus einer Notlösung aus dem Restaurant eine neue Advents-Familientradition wurde",
+          "summary": "Ein klassisches Festessen, das besonders an Weihnachten für gemütliche Stunden am Tisch sorgt: Knusprige Gänsekeulen treffen auf fluffige Semmelknödel, aromatische Bratensoße und fruchtiges Rotkraut.",
+          "source": "Good News Magazin",
+          "url": "https://goodnews-magazin.de/wie-aus-einer-notloesung-aus-dem-restaurant-eine-neue-advents-familientradition-wurde/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
+          "lang": "de",
+          "published": "2026-12-22T11:13:57.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Man Spent 7 Years Picking up Plastic on Portugal’s Coastline–1.6 Tons and a Million Cigarettes",
+          "summary": "A nomad’s 7-year journey around Portugal’s coastline and islands has come to an end with news that he collected an estimated 1.6 tons of plastic waste and 1.1 million cigarette butts along the way.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/man-spent-7-years-picking-up-plastic-on-portugals-coastline-1-6-tons-and-a-million-cigarettes/",
+          "lang": "en",
+          "published": "2026-12-23T19:30:49.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "His Grandfather Represented MLK. Now This Judge Is Going Viral for Freeing a Wrongfully Convicted Man",
+          "summary": "Memphis Judge Javier Bailey II has gone viral for the emotional speech he delivered as he overturned the conviction of Andrew Hayes, who spent nearly 20 years behind bars for a murder he did not commit. Video of the Dec.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/his-grandfather-represented-mlk-now-this-judge-is-going-viral-for-freeing-a-wrongfully-convicted-man/",
+          "lang": "en",
+          "published": "2026-12-23T16:30:13.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Santa Still Reaches the Most Remote Places on Earth Thanks to the Longest-Running Humanitarian Mission",
+          "summary": "This story came to us from PassItOn.com, which is part of The Foundation for a Better Life. They offer inspirational messages as a contribution toward promoting universal values, good role models, and a better life.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/operation-christmas-drop-record-300-bundles-remote-pacific-islands/",
+          "lang": "en",
+          "published": "2026-12-23T16:00:04.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "102-Year-Old ‘Mimmie’ Has Hand-Stitched About 129 Christmas Ornaments for Her 9 Great-Grandchildren",
+          "summary": "Every December, a package from Naples, Florida, arrives for each of Toni Tuttle’s nine great-grandchildren. Inside is a Christmas ornament she stitched by hand, one of about 129 the 102-year-old has made for them over 22 years. Her family calls her Mimmie.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/102-year-old-mimmie-129-christmas-ornaments-great-grandchildren/",
+          "lang": "en",
+          "published": "2026-12-23T14:00:12.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "items": [
         {
@@ -1647,57 +1724,7 @@
           "published": "2026-11-23T01:55:12.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-22",
-      "items": [
-        {
-          "category": "Gesellschaft",
-          "title": "Heute startet unsere Good Christmas Kampagne",
-          "summary": "",
-          "source": "Good News",
-          "url": "https://goodnews.eu/heute-startet-unsere-godd-christmas-kampagne/",
-          "lang": "de",
-          "published": "2026-11-22T09:57:52.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "Breath of a Whale Captured by Drone Allows Full Genome Sequencing Without Intrusion",
-          "summary": "The exhale from a whale’s blowhole has been captured by drones, and used to complete the genome sequencing of one of the ocean giants for the first time. Researchers from the University of St.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/breath-of-whale-captured-via-drone-to-complete-genome-sequence/",
-          "lang": "en",
-          "published": "2026-11-21T17:30:30.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "Pub Owner Spends Thousands on Stunning Holiday Display–All to Cheer Up Depressed Locals",
-          "summary": "A pub owner took advantage of the Christmas season, spending thousands on a festive light display to cheer up his town’s locals.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/pub-owner-spends-thousands-on-stunning-holiday-display-all-to-cheer-up-depressed-locals/",
-          "lang": "en",
-          "published": "2026-11-21T15:53:53.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "First Human Trial to Slash Bad Cholesterol by 50% With One Injection of CRISPR Gene-Editing Therapy",
-          "summary": "A one-time infusion of CRISPR gene editing therapy slashed dangerous cholesterol by 52%, with the patients still experiencing the benefit 12 months after initial treatment, and without side effects.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/first-human-trial-to-slash-bad-cholesterol-by-50pt-with-one-crispr-injection/",
-          "lang": "en",
-          "published": "2026-11-21T14:24:30.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "33 Kids Wrote Letters to a Wounded Veteran. 60 Years Later, His Son Is Searching to Thank Each One",
-          "summary": "In 1967, 33 Massachusetts schoolchildren were given a project: write a letter to a Navy corpsman they had never met who was wounded in Vietnam.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
-          "lang": "en",
-          "published": "2026-11-20T22:00:41.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-23"
+  "updated": "2026-12-24"
 }
