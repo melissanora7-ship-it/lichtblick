@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Unser letzter Weihnachtsgruß",
+          "summary": "Finale unserer Weihnachtsausgabe: Wir sagen von Herzen DANKE für ein Jahr voller gemeinsamer Zuversicht und für eure tolle Unterstützung bei unserer Good-Christmas-Kampagne.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/unser-letzter-weihnachtsgruss/",
+          "lang": "de",
+          "published": "2026-12-24T12:05:33.000Z"
+        },
+        {
+          "category": "Natur",
+          "title": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
+          "summary": "A new pastime is taking root across the world thanks to a software designer who loves old trees. Ancient Trees is an app that lets you see which old or quirky trees are nearby in your area, and which are “worth a detour,” as the designer, Hidde Burgmans, …",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/green-thumbed-coder-builds-app-for-locating-nearby-ancient-trees-that-are-worth-a-detour/",
+          "lang": "en",
+          "published": "2026-12-24T20:00:59.000Z"
+        },
+        {
+          "category": "Tiere",
+          "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+          "summary": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+          "lang": "en",
+          "published": "2026-12-24T16:30:59.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
+          "summary": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children’s grandmother, then gave the shivering kids their own sweatshirts.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
+          "lang": "en",
+          "published": "2026-12-24T15:00:26.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Twins Born at 23 Weeks Spend First Christmas Together After 509 Days in the NICU",
+          "summary": "Twins Case and Cooper Brown were born four months early, weighing 1 pound, 9 ounces each. After a 509-day NICU stay for Cooper, the Katy, Texas, brothers are spending their first Christmas together under one roof with their family. The boys arrived on Dec.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/nicu-twins-first-christmas/",
+          "lang": "en",
+          "published": "2026-12-24T13:00:09.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "items": [
         {
@@ -1665,66 +1715,7 @@
           "published": "2026-11-23T16:04:07.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-23",
-      "items": [
-        {
-          "category": "Gesundheit",
-          "title": "Der größte Süßwassersee der Welt erholt sich, neue Zahnseide erkennt Hinweise auf Krankheiten, mit GTA den Klimawandel sichtbar machen",
-          "summary": "Mit guten Nachrichten in die neue Woche!",
-          "source": "Good News",
-          "url": "https://goodnews.eu/der-groesste-suesswassersee-der-welt-erholt-sich-neue-zahnseide-erkennt-hinweise-auf-krankheiten-mit-gta-den-klimawandel-sichtbar-machen/",
-          "lang": "de",
-          "published": "2026-11-23T12:12:14.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Freddie Nole Waits at the Prison Gates So No One Walks Out Alone",
-          "summary": "JoyDrops champions awards-eligible documentary shorts about joy, a counterweight to a category often dominated by tragedy. Good News Network has partnered with JoyDrops to spotlight these films and talk with the filmmakers behind them.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/freddie-nole-waits-at-the-prison-gates-so-no-one-walks-out-alone/",
-          "lang": "en",
-          "published": "2026-11-23T13:35:29.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "How a T-Shirt Startup’s Manifesto Got People Everywhere Rethinking Their Lives",
-          "summary": "Just in time for the holidays, Good News Network has teamed up with Holstee on a curated collection of gifts that celebrate living well. Shop the collection. “If you’re looking for the love of your life, stop.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/how-a-t-shirt-startups-manifesto-got-people-everywhere-rethinking-their-lives/",
-          "lang": "en",
-          "published": "2026-11-23T12:40:07.000Z"
-        },
-        {
-          "category": "Wissenschaft",
-          "title": "First of 3 Consecutive Supermoons to Begin Tonight – Look to the East for the Beaver Moon",
-          "summary": "The next 3 consecutive full moons will weigh in as supermoons—and the first one is set to dazzle tonight and tomorrow. The Moon’s brightest period will come at 9:40 a.m.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/first-of-3-consecutive-supermoons-to-begin-tonight-look-to-the-east-for-the-beaver-moon/",
-          "lang": "en",
-          "published": "2026-11-23T12:30:42.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "The City That Kicked Out Cars Before It Was Cool",
-          "summary": "As a taxi driver, Juan Barbosa should in theory be one of the strongest opponents of a crackdown on cars. But, puffing on a cigarette beside his vehicle on a sultry August afternoon, the inhabitant of Pontevedra, Spain, admits that he finds himself in …",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/pontevedra-car-free-city/",
-          "lang": "en",
-          "published": "2026-11-23T08:00:33.000Z"
-        },
-        {
-          "category": "Gesundheit",
-          "title": "New Method Treats Severe Thumb Arthritis With Joint Replacement – Just like a New Hip or Shoulder",
-          "summary": "A new thumb implant is transforming hand function for people with advanced arthritis. Traditionally, doctors remove the trapezium, a small bone at the thumb’s base To overcome “bone-on-bone contact” the new treatment that uses a “ball-and-socket” designed as …",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/new-way-to-treat-severe-thumb-arthritis-with-joint-replacement/",
-          "lang": "en",
-          "published": "2026-11-23T01:55:12.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-24"
+  "updated": "2026-12-25"
 }
