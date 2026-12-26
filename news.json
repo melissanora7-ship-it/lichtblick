@@ -1,6 +1,47 @@
 {
   "editions": [
     {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+          "summary": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for families in need.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+          "lang": "en",
+          "published": "2026-12-25T19:00:31.000Z"
+        },
+        {
+          "category": "Gesundheit",
+          "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+          "summary": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+          "lang": "en",
+          "published": "2026-12-25T16:30:16.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "17-Year-Old ‘Sock Kid’ Collects and Donates More than 20,000 Winter Items Over 10 Years",
+          "summary": "Aiden Silverton was 7 when he spotted a hole in a stranger’s sock. Ten winters later, the Fort Thomas, Kentucky, teen known as “The Sock Kid” is wrapping up his final clothing drive after collecting more than 20,000 winter items over the past decade for those …",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/sock-kid-aiden-silverton-20836-winter-items/",
+          "lang": "en",
+          "published": "2026-12-25T14:00:48.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "‘Christmas Miracle’ Arrives as Viral Video Helps 81-Year-Old Finally Retire",
+          "summary": "For the first time, 81-year-old Paul McCarthy is spending Christmas as a retiree. McCarthy had been mowing lawns for money, seven days a week.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/christmas-miracle-81-year-old-retire/",
+          "lang": "en",
+          "published": "2026-12-25T13:00:43.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "items": [
         {
@@ -1656,66 +1697,7 @@
           "published": "2026-11-24T16:30:36.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-24",
-      "items": [
-        {
-          "category": "Klima",
-          "title": "Weniger PFAS in Englands Flüssen, Energiewende bringt neue Arbeitsplätze in Brandenburg, Fortschritte im Kampf gegen Malaria",
-          "summary": "Gute Nachrichten für einen guten Tag!",
-          "source": "Good News",
-          "url": "https://goodnews.eu/weniger-pfas-in-englands-fluessen-energiewende-bringt-neue-arbeitsplaetze-in-brandenburg-fortschritte-im-kampf-gegen-malaria/",
-          "lang": "de",
-          "published": "2026-11-24T13:37:14.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "Annäherung zwischen EU und GB, Erdwärme vom Fußballplatz",
-          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/annaeherung-zwischen-eu-und-gb/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-23T15:29:10.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "A Childhood Promise Mobilizes ‘Thanksgiving Heroes,’ Serving Thousands Nationwide This Holiday",
-          "summary": "What began as an 11-year-old boy’s promise to his mother has launched ‘Thanksgiving Heroes,’ a nationwide effort to bring holiday meals to those in need. This year, they will feed 3,600 families in Utah alone.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/thanksgiving-heroes-rob-adams-childhood-promise/",
-          "lang": "en",
-          "published": "2026-11-24T12:52:48.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Charity Swaps Tuition Fees for Coconuts So Every Islander Can Afford School",
-          "summary": "The coconut palm is often called the Tree of 1,000 Uses, though ‘school tuition voucher’ is not typically one of those 1,000.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
-          "lang": "en",
-          "published": "2026-11-24T12:30:30.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Determined Volunteer Rescues Lost Toddler in the Desert: ‘She may not be our child, but she could be’",
-          "summary": "An Arizona community is celebrating a local grandfather who found a missing toddler in the middle of the cold desert night.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
-          "lang": "en",
-          "published": "2026-11-23T18:00:29.000Z"
-        },
-        {
-          "category": "Tiere",
-          "title": "One-of-a-Kind Refuge to 200,000 Walrus Protected Forever in Alaska",
-          "summary": "American conservationists have secured protections for a truly unique-in-the-world ecosystem along the state’s Bering Sea coastline.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/one-of-a-kind-refuge-to-200000-walrus-protected-forever-in-alaska/",
-          "lang": "en",
-          "published": "2026-11-23T16:04:07.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-25"
+  "updated": "2026-12-26"
 }
