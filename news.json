@@ -1,6 +1,56 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "category": "Natur",
+          "title": "Gesundheit, Tierschutz und positive globale Entwicklungen",
+          "summary": "2026 war voller guter Nachrichten – hier sind sechs, die mehr Aufmerksamkeit verdient haben.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/gesundheit-tierschutz-und-positive-globale-entwicklungen/",
+          "lang": "de",
+          "published": "2026-12-28T09:10:20.000Z"
+        },
+        {
+          "category": "Natur",
+          "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+          "summary": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the UK capital.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+          "lang": "en",
+          "published": "2026-12-28T12:30:19.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
+          "summary": "Heartwarming photos capture family and friends reuniting for Christmas at airports including UK’s Heathrow. Each created a scene reminiscent of the 2003 holiday classic Love Actually, in which the opening and closing scenes were shot in London’s Heathrow.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/real-life-scenes-of-love-actually-as-families-reunite-in-airport-home-for-christmas/",
+          "lang": "en",
+          "published": "2026-12-27T23:04:42.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "LA Collects 3.3 Bil. Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+          "summary": "Following powerful December storms that brought days of heavy rain, Los Angeles officials announced the city was able to capture and store 3.3 billion gallons of stormwater—enough to fill more than 5,000 Olympic-sized swimming pools.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/la-collects-3-bil-gallons-of-rainwater-during-storms/",
+          "lang": "en",
+          "published": "2026-12-27T19:28:23.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+          "summary": "Emerging from the soil in Northern Greece, archeologists have unveiled a masterful mosaic floor of thousands of tiny pebbles, constructed 2,500-years ago.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/greeks-uncover-ancient-mosaic-floor-in-hall-where-aristotle-taught/",
+          "lang": "en",
+          "published": "2026-12-27T16:39:05.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "items": [
         {
@@ -1638,75 +1688,7 @@
           "published": "2026-11-26T14:00:54.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-26",
-      "items": [
-        {
-          "category": "Gesundheit",
-          "title": "Solarstrom knackt Marke von 100 Terawattstunden, mehr Wohnraum durch Baugebot",
-          "summary": "Hier kommt der lösungsorientierte Nachrichten-Überblick, zusammengestellt von unserem Partner Squirrel News.",
-          "source": "Good News Magazin",
-          "url": "https://goodnews-magazin.de/solarstrom-knackt-marke-von-100terawattstunden/?utm_source=rss&utm_medium=rss&utm_campaign=feed",
-          "lang": "de",
-          "published": "2026-11-25T15:11:04.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
-          "summary": "These Volunteer Farmers Raise $400,000 Each Year for Teens Going to College Texas Community Sharecropping Scholarships, Earning Millions for Their Kids’ Futures Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College Texas residents …",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
-          "lang": "en",
-          "published": "2026-11-26T12:30:16.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "This Year, The Perfect Thanksgiving Film Features Two Icons, One Friendship and Endless Joy",
-          "summary": "Thanksgiving is a time for gathering, giving thanks, and remembering that joy is possible even when life has been hard. Few films capture that spirit better than Mission: JOY.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/mission-joy-perfect-friendship-film-key-to-happiness/",
-          "lang": "en",
-          "published": "2026-11-26T11:00:41.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "The Portlanders Turning Rescued Food Into Restaurant-Quality Meals",
-          "summary": "It’s a Tuesday morning in early October and chef Bradley Cohen, 49, is trying to improvise a meal from a hotel pan full of pork loins.",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/portland-urban-gleaners/",
-          "lang": "en",
-          "published": "2026-11-26T08:00:37.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Detectives Recover 13th Century Sculpture Stolen by Notorious ‘Gentleman Thief’ Erik the Belgian",
-          "summary": "Another of the infamous gentleman art thief “Erik the Belgian’s” heists have been solved. For nearly half a century, a 13th-century carving of the Virgin Mary sat in a Spanish police database as an unsolved case.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/detectives-recover-13th-century-sculpture-stolen-by-notorious-gentleman-thief-erik-the-belgian/",
-          "lang": "en",
-          "published": "2026-11-25T19:30:55.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "Roman Glass Among the Silk Road Treasures Unearthed in Nomadic Noble’s Tomb",
-          "summary": "The legendary character of the Silk Road was in full focus recently in Mongolia, where excavations of a nomad’s tomb unearthed objects all the way from Classical Rome.",
-          "source": "Good News Network",
-          "url": "https://www.goodnewsnetwork.org/roman-glass-among-the-silk-road-treasures-unearthed-in-nomadic-nobles-tomb/",
-          "lang": "en",
-          "published": "2026-11-25T16:30:05.000Z"
-        },
-        {
-          "category": "Gesellschaft",
-          "title": "What We’re Reading: Building a Walkable City From Scratch",
-          "summary": "Welcome back to our weekly behind-the-scenes glimpse at what’s getting our team talking. Tell us what you’ve been reading at info@reasonstobecheerful.world and we just might feature it here.",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/what-were-reading-walkable-utah-city/",
-          "lang": "en",
-          "published": "2026-11-25T14:09:59.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-27"
+  "updated": "2026-12-28"
 }
