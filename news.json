@@ -1,6 +1,74 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Die Top 6 Good News aus dem Herbst und Winter",
+          "summary": "",
+          "source": "Good News",
+          "url": "https://goodnews.eu/die-top-6-good-news-aus-dem-herbst-und-winter/",
+          "lang": "de",
+          "published": "2026-12-31T12:00:23.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Sechs Lieblingsnachrichten aus dem Sommer 2026",
+          "summary": "Lust auf eine kleine Portion Sommerwärme im Dezember? Ich blicke zurück auf die sonnigen Monate und habe sechs meiner absoluten Lieblingsnachrichten aus dem Sommer 2026 für euch zusammengestellt.",
+          "source": "Good News",
+          "url": "https://goodnews.eu/sechs-lieblingsnachrichten-aus-dem-sommer-2026/",
+          "lang": "de",
+          "published": "2026-12-30T13:02:45.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "The Year People Showed Up: 10 Stories of Kindness From 2026",
+          "summary": "In 2026, people showed up for others in a packed convention center, on a snowy highway and outside prison gates. These 10 kindness stories, among the year’s most popular on Good News Network, show ordinary helpers and famous givers making life better for …",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/kindness-stories-2026-year-people-showed-up/",
+          "lang": "en",
+          "published": "2026-12-31T11:30:11.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "The Year in Cheer",
+          "summary": "Happy New Year! At the end of each year, we look back at the many surprising, impressive, weird and wonderful ways the world has gotten better. So here it is, our epic list — may it bring you cheer, inspiration and hope for the year to come. Note: Some of...",
+          "source": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/year-in-cheer-2026/",
+          "lang": "en",
+          "published": "2026-12-31T08:00:58.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Moving the Mormon Temple and Building a Brand New Island: Our Five Feats of Engineering in 2026",
+          "summary": "From building a new island in the North Sea to lifting an enormous stadium roof 180 feet into the air, engineers found some remarkable solutions to seemingly impossible construction challenges this year.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/moving-the-mormon-temple-and-building-a-brand-new-island-our-five-feats-of-engineering-in-2026/",
+          "lang": "en",
+          "published": "2026-12-30T20:00:07.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+          "summary": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year’s Eve.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+          "lang": "en",
+          "published": "2026-12-30T16:46:42.000Z"
+        },
+        {
+          "category": "Tiere",
+          "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+          "summary": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+          "lang": "en",
+          "published": "2026-12-30T16:30:14.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "items": [
         {
@@ -1710,21 +1778,7 @@
           "published": "2026-11-30T14:58:47.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-29",
-      "items": [
-        {
-          "category": "Gesellschaft",
-          "title": "Mehr vegane Weihnachtsmärkte, stressfrei durch die Adventszeit, Briefe schreiben gegen Einsamkeit",
-          "summary": "Passend zum ersten Advent und unserer Christmas-Kampagne erwartet euch eine weihnachtliche Ausgabe mit guten Nachrichten.",
-          "source": "Good News",
-          "url": "https://goodnews.eu/mehr-vegane-weihnachtsmaerkte-stressfrei-durch-die-adventszeit-briefe-schreiben-gegen-einsamkeit/",
-          "lang": "de",
-          "published": "2026-11-29T10:30:23.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-30"
+  "updated": "2026-12-31"
 }
