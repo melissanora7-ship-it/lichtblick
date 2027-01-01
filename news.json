@@ -1,6 +1,65 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "items": [
+        {
+          "category": "Gesellschaft",
+          "title": "Happy New Year! Sechs kostenlose Leseproben aus dem Medienpass",
+          "summary": "Unser Vorsatz für 2027: der konsequente Medienwechsel – sechs kostenlose Leseproben aus dem Medienpass",
+          "source": "Good News",
+          "url": "https://goodnews.eu/happy-new-year-sechs-kostenlose-leseproben-aus-dem-medienpass/",
+          "lang": "de",
+          "published": "2027-01-01T10:00:35.000Z"
+        },
+        {
+          "category": "Gesellschaft",
+          "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
+          "summary": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall. Examining the deck, they found contact information that put them in touch with a North Carolina middle school called Newport.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+          "lang": "en",
+          "published": "2027-01-01T12:00:17.000Z"
+        },
+        {
+          "category": "Gesundheit",
+          "title": "Why Teens Are Becoming Doulas",
+          "summary": "In high school, Addie Johnston already thought she had her future mapped out: She was going to be a pediatrician. Then, during a hospital rotation in a professional studies program during her junior year of high school, she and a classmate watched a …",
+          "source": "Reasons to be Cheerful",
+          "url": "https://reasonstobecheerful.world/gen-z-doulas/",
+          "lang": "en",
+          "published": "2027-01-01T08:00:33.000Z"
+        },
+        {
+          "category": "Tiere",
+          "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
+          "summary": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately 9,500 plant species are found nowhere else on Earth.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
+          "lang": "en",
+          "published": "2026-12-31T16:30:19.000Z"
+        },
+        {
+          "category": "Klima",
+          "title": "Trees Are Absorbing 25% More Carbon Now Than a Century Ago, 100-year Analysis Shows",
+          "summary": "Since 1901, tree species from around the world have become markedly more efficient at performing photosynthesis, the process by which carbon dioxide is taken in through a plant’s leaves.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/trees-are-absorbing-25-more-carbon-now-than-a-century-ago-100-year-analysis-shows/",
+          "lang": "en",
+          "published": "2026-12-31T14:00:15.000Z"
+        },
+        {
+          "category": "Tiere",
+          "title": "Lost in the Woods, A Hansel and Gretel Trail of Hotdogs Brought a Woman’s Beloved Dog Home",
+          "summary": "A woman’s lost dog in the Adirondacks captured the hearts of his rescuers after a 3-week goose chase that saw him play homewrecker among a family of coyotes.",
+          "source": "Good News Network",
+          "url": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+          "lang": "en",
+          "published": "2026-12-31T12:30:33.000Z"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "items": [
         {
@@ -1755,30 +1814,7 @@
           "published": "2026-12-01T08:00:51.000Z"
         }
       ]
-    },
-    {
-      "date": "2026-11-30",
-      "items": [
-        {
-          "category": "Gesellschaft",
-          "title": "Schweiz stimmt für Böllerverbot, Niederlande wollen Delfinzucht verbieten, größte Wildbrücke der Welt eröffnet",
-          "summary": "Sechs gute Nachrichten für einen guten Wochenstart.",
-          "source": "Good News",
-          "url": "https://goodnews.eu/schweiz-stimmt-fuer-boellerverbot-niederlande-wollen-delfinzucht-verbieten-groesste-wildbruecke-der-welt-eroeffnet/",
-          "lang": "de",
-          "published": "2026-11-30T12:31:34.000Z"
-        },
-        {
-          "category": "Klima",
-          "title": "Uber Drivers Are Flocking to EVs",
-          "summary": "This story was originally published by Canary Media. U.S. electric vehicle sales fell off a cliff last year after Republicans deleted the federal EV tax credit.",
-          "source": "Reasons to be Cheerful",
-          "url": "https://reasonstobecheerful.world/uber-drivers-are-flocking-to-evs/",
-          "lang": "en",
-          "published": "2026-11-30T14:58:47.000Z"
-        }
-      ]
     }
   ],
-  "updated": "2026-12-31"
+  "updated": "2027-01-01"
 }
